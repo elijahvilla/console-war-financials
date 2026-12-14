@@ -1,5 +1,7 @@
 # Console War Financials: Xbox vs PlayStation, from SEC filings
 
+[![Monthly refresh](https://github.com/elijahvilla/console-war-financials/actions/workflows/refresh.yml/badge.svg)](https://github.com/elijahvilla/console-war-financials/actions/workflows/refresh.yml)
+
 An automated pipeline that pulls Microsoft's 10-K and Sony's 20-F filings from SEC EDGAR, isolates each company's gaming segment, puts both on the same footing (currency and fiscal year), checks the data, and produces a finance-style **Excel variance report** and charts. It refreshes itself monthly with GitHub Actions.
 
 ![Xbox vs PlayStation gaming revenue, FY2016-FY2026](docs/revenue_usd.png)
