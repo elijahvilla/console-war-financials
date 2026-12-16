@@ -1,4 +1,3 @@
-"""Shared test builders (test-only code)."""
 from datetime import date, timedelta
 
 from cwf.extract import Row
