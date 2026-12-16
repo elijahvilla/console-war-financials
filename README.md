@@ -8,7 +8,7 @@ A pipeline that pulls Microsoft's 10-K and Sony's 20-F filings from SEC EDGAR an
 
 ## Findings
 
-The weak yen hid PlayStation's growth. In FY2024 PlayStation revenue grew 17.1% in yen but only 9.8% in dollars. In FY2025 the gap was 9.4% vs 3.8%. Comparing it to Xbox in dollars without that context undersells how PlayStation actually did.
+The weak yen made PlayStation's growth look smaller. In FY2024 PlayStation revenue grew 17.1% in yen but only 9.8% in dollars. In FY2025 the gap was 9.4% vs 3.8%. Comparing it to Xbox in dollars without that context undersells how PlayStation actually did.
 
 Activision closed most of the gap, but only for a while. Xbox's share of combined revenue went from 36.5% in FY2023 to 43.4% in FY2025, with a 39.0% jump in the year the deal closed. In FY2026 Xbox fell 7.1% while PlayStation still grew.
 
