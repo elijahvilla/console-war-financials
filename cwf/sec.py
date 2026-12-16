@@ -1,4 +1,4 @@
-"""Polite SEC EDGAR client: identifies itself (User-Agent from env), throttles, retries, caches on disk.
+"""SEC EDGAR client: sends a contact User-Agent, throttles, retries, and caches on disk.
 
 The User-Agent is a contact the SEC requires. It is read from SEC_USER_AGENT (.env) and is never printed,
 logged, or written to the cache: cache files hold only response bodies, keyed by sha256(url).

@@ -1,4 +1,5 @@
-"""End to end: find filings -> parse XBRL -> extract gaming rows -> FX -> DuckDB model -> checks -> Excel + charts.
+"""End to end: find filings, parse XBRL, extract gaming rows, convert yen to USD, build the DuckDB model,
+run the checks, then write the Excel report and charts.
 
 python -m cwf.pipeline            # downloads anything not cached (needs SEC_USER_AGENT in .env)
 python -m cwf.pipeline --offline  # cache only; fails on a miss
